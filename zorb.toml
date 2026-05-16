@@ -1,0 +1,10 @@
+[package]
+name = "@data/linked-hash-map"
+version = "0.5.6"
+edition = "2026"
+authors = ["The Zeta Foundation <team@z-lang.org>"]
+description = "Insertion-order preserving hash map for Zeta — LinkedHashMap with O(1) lookups, front/back, move-to-front/back"
+license = "MIT"
+repository = "https://github.com/murphsicles/linked-hash-map"
+keywords = ["hash-map", "linked-list", "ordered", "insertion-order", "data-structure"]
+categories = ["data-structures::hash-map"]
